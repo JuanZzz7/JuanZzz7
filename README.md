@@ -32,7 +32,7 @@ I am especially interested in building applications that are **functional, maint
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ### Databases
